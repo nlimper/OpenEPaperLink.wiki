@@ -1,10 +1,6 @@
 # Wiki Index
 
-- [Background](#background)
-- [Hardware](#hardware)
-- [Firmware](#firmware)
-- [Software](#software)
-- [Usage](#usage)
+Welcome
 
 ## Background
 
